@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "66f77ae3ed3238051c4396d59ce2d609c4d68dd9e6d27b755c6e9018a5a817ed",
+      "bytes": 5657
+    },
+    "certificate.json": {
+      "sha256": "ba46ffd0b6f7ec6bdd84bc063860e7ac0ad3478bc145e5a31ed8965f038a330d",
+      "bytes": 6166
+    },
+    "diagram-verification.json": {
+      "sha256": "ed4ed71913144e2541953174cac5e668e78c7a8e0e04e4abbf5bc0407019fce6",
+      "bytes": 427
+    },
+    "matrices.tex": {
+      "sha256": "9b06937aeb46a96c9a0eaec77dc62113e4ff2a4cce95eab409346f4cd9b6917e",
+      "bytes": 1545
+    },
+    "metadata.json": {
+      "sha256": "54c951210fa263d6eb13597e5dbeb9c5dc707ec03367c77f23cf8b7d29a9fbca",
+      "bytes": 1911
+    },
+    "note.tex": {
+      "sha256": "4f0d483a30dc90ee7d6b195a995cabb60cf6d92f674e14a2f20db90f9c4cec24",
+      "bytes": 19799
+    },
+    "sibling-verification.json": {
+      "sha256": "4fb4a1d3eccc51aa861ae01cafd7ca5727159e445d571427900e6841d5686e8a",
+      "bytes": 486
+    },
+    "verification.json": {
+      "sha256": "e555f1aaa56dca6f504f9c80d742d25626b2401b0d89caa0c7e7ed5f1bd00407",
+      "bytes": 468
+    },
+    "verify.py": {
+      "sha256": "fb8304050ed1dcac3487437185ae324fc126d72028f841aa2bbfb2a88daa19d4",
+      "bytes": 6040
+    },
+    "verify_diagrams.py": {
+      "sha256": "95f0caa1db59b7f2ce8a02c1931c283ab65b094fd7bc1a1dc52d0ca23ca5eeaa",
+      "bytes": 8396
+    },
+    "verify_siblings.py": {
+      "sha256": "123f5ff2f68cf3f7f938f30cffa5c248ed92bcb8fb7840d69583bde7566ebc1c",
+      "bytes": 5655
+    }
+  }
+}

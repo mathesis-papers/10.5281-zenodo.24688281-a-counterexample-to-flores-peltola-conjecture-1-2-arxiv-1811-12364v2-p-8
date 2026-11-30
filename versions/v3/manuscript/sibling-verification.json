@@ -1,0 +1,19 @@
+{
+  "adjacent_pair_corner_dimensions": [
+    3,
+    3
+  ],
+  "algebra_generated_by_all_adjacent_pair_corners_dimension": 14,
+  "all_checks_hold": true,
+  "coefficient_field": "Q(sqrt(3))",
+  "compressed_basis_elements_outside_generated_algebra": 4,
+  "compressed_basis_hyperplane_decompositions": 132,
+  "fusion_multiplicities_by_defect": {
+    "0": 1,
+    "2": 3,
+    "4": 2,
+    "6": 1
+  },
+  "local_polynomial_spans_equal_pair_corners": true,
+  "sum_of_squared_multiplicities": 15
+}

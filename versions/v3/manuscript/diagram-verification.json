@@ -1,0 +1,13 @@
+{
+  "all_checks_hold": true,
+  "associativity_controls": 3300,
+  "basis_diagrams_reached_by_generators": 132,
+  "coefficient_field": "Q(sqrt(3))",
+  "corner_dimension": 15,
+  "corner_dimension_after_adjoining_witness": 15,
+  "diagram_basis_size": 132,
+  "generated_ambient_unital_dimension": 15,
+  "generated_corner_dimension": 14,
+  "witness_outside_ambient_unital_closure": true,
+  "witness_outside_generated_corner": true
+}

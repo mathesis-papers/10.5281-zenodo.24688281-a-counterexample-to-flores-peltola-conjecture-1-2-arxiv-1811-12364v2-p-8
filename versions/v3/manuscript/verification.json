@@ -1,0 +1,18 @@
+{
+  "all_identities_hold": true,
+  "coefficient_ring": "Q[omega]/(omega^2-3)",
+  "compressed_generator_eigenvector_identities": 2,
+  "dimension": 9,
+  "ordered_adjacent_relations": 8,
+  "ordered_distant_relations": 12,
+  "projector_idempotence": true,
+  "projector_product": true,
+  "quadratic_relations": 5,
+  "row_projector_identity": true,
+  "separating_coordinate_zero_based": 6,
+  "separating_value": [
+    "0",
+    "-2/3"
+  ],
+  "successive_row_identities": 7
+}
